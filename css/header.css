@@ -1,0 +1,36 @@
+.header {
+  position: absolute;
+  width: var(--header-width);
+  height: var(--header-height);
+  top: 0;
+  left: 0;
+  overflow: hidden;
+}
+
+.grass {
+  position: absolute;
+  width: 140px;
+  height: 145px;
+  background: url('../img/grass.png') no-repeat center/cover;
+}
+
+.grass_1 {
+  left: 45px;
+  top: -2px;
+}
+
+.grass_2 {
+  left: 510px;
+  top: -2px;
+}
+
+.main-text {
+  position: absolute;
+  left: 218px;
+  top: 8px;
+  width: 409px;
+  font-family: 'Abhaya Libre';
+  font-size: 48px;
+  line-height: 57px;
+  color: #2DB105;
+}

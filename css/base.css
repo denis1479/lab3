@@ -1,0 +1,16 @@
+/* base.css */
+@import url('https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@400&family=Roboto:wght@300;400;800&display=swap');
+
+:root {
+  --site-width: 1440px;
+  --site-height: 1024px;
+  --header-width: 720px;
+  --header-height: 163px;
+  --color-bg: #F9F0A9;
+  --color-green: #37B76C;
+  --color-dark-green: #104500;
+}
+
+body {
+  background: var(--color-bg);
+}

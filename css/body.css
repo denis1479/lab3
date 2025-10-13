@@ -1,0 +1,40 @@
+.body {
+  position: absolute;
+  width: 875px;
+  height: 707px;
+  left: 0;
+  top: 163px;
+}
+
+.waterfall {
+  position: absolute;
+  width: 900px;
+  height: 700px;
+  background: url('../img/waterfall-2.png') no-repeat center/cover;
+  opacity: 0.2;
+}
+
+.body-text {
+  position: absolute;
+  left: 15px;
+  top: 13px;
+  width: 860px;
+  height: 696px;
+  font-family: 'Roboto';
+  font-weight: 300;
+  font-size: 28px;
+  color: var(--color-green);
+  text-align: center;
+}
+
+.products {
+  position: absolute;
+  left: 15px;
+  top: 389px;
+  width: 854px;
+  height: 168px;
+  font-family: 'Roboto';
+  font-weight: 300;
+  font-size: 24px;
+  color: var(--color-green);
+}
